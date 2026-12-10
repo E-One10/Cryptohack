@@ -1,0 +1,5 @@
+1. Открываем файл tls3.cryptohack.org.pcapng в Wireshark.
+2. Открываем "Правка" - "Параметры".
+3. В меню слева выбираем "Protocols" - "TLS".
+4. В поле "(Pre)-Master-Secret log filename" выбираем файл keylogfile.txt, затем нажимаем "ОК".
+5. Открываем "Анализ" - "Отслеживать" - "TLS поток", появляется флаг: crypto{export_SSLKEYLOGFILE} .

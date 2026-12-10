@@ -1,0 +1,5 @@
+1. Открываем файл tls2.cryptohack.org.pcapng в Wireshark.
+2. Открываем "Правка" - "Параметры".
+3. В меню слева выбираем "Protocols" - "TLS".
+4. Рядом с "RSA keys list" нажимаем "Изменить...", в появившемся окне "TLS Decrypt" нажимаем "+", добавляем файл privkey.pem, нажимаем "ОК". В окне "Wireshark ⋅ Параметры" нажимаем "ОК".
+5. Открываем "Анализ" - "Отслеживать" - "TLS поток", появляется флаг: crypto{weaknesses_of_non_ephemeral_key_exchange} .

@@ -1,0 +1,6 @@
+1. Открываем файл no-finished-tls3.cryptohack.org.pcapng в Wireshark.
+2. Открываем "Правка" - "Параметры".
+3. В меню слева выбираем "Protocols" - "TLS".
+4. В поле "(Pre)-Master-Secret log filename" выбираем файл keylogfile.txt, затем нажимаем "ОК".
+5. Анализируя пакеты 8 и 10 и заполняя пропуски в файле client_finished.py, получаем файл authenticated_handshake.py.
+6. Запускаем полученный скрипт на исполнение и получаем флаг.

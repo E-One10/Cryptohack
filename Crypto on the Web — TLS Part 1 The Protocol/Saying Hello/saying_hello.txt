@@ -1,0 +1,100 @@
+$ openssl s_client -connect tls1.cryptohack.org:443 -tls1_2
+
+Connecting to 178.62.74.206
+CONNECTED(00000003)
+depth=2 C=US, O=Internet Security Research Group, CN=ISRG Root X1
+verify return:1
+depth=1 C=US, O=Let's Encrypt, CN=R11
+verify return:1
+depth=0 CN=tls1.cryptohack.org
+verify return:1
+---
+Certificate chain
+ 0 s:CN=tls1.cryptohack.org
+   i:C=US, O=Let's Encrypt, CN=R11
+   a:PKEY: rsaEncryption, 2048 (bit); sigalg: RSA-SHA256
+   v:NotBefore: Apr  5 20:24:17 2025 GMT; NotAfter: Jul  4 20:24:16 2025 GMT
+ 1 s:C=US, O=Let's Encrypt, CN=R11
+   i:C=US, O=Internet Security Research Group, CN=ISRG Root X1
+   a:PKEY: rsaEncryption, 2048 (bit); sigalg: RSA-SHA256
+   v:NotBefore: Mar 13 00:00:00 2024 GMT; NotAfter: Mar 12 23:59:59 2027 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+MIIFJjCCBA6gAwIBAgISBbtQ2d4C8p837H9KvXVB7+2DMA0GCSqGSIb3DQEBCwUA
+MDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQD
+EwNSMTEwHhcNMjUwNDA1MjAyNDE3WhcNMjUwNzA0MjAyNDE2WjAeMRwwGgYDVQQD
+ExN0bHMxLmNyeXB0b2hhY2sub3JnMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIB
+CgKCAQEAvIwbWdEMiOE9TL2nNwhR5wpKy1CETMoFnIUcthYmn2UCi4FFTKkKEKT4
+d4FbLBCGLSUOy7oyRJGmkPYtZVvAEqYLsEmMq3CG7ENAL/iaEll9198UUf2eJY5g
+VzmtMAkXpkq7javkEZQLF7HDncthoSStVJysImlHa6bafgyjjvQLMwb+ZNUiAEdk
+rA2c/a56RlpZtz8kO/YXXmYM3nlDAVtXy6l6P3ApPtxb83hDj77qWg3qrhv3bzSx
+oh4Lq71tBoqklYi65IGskaAPzrv4YsHOgC2x09Qbk0Vl7rirQbKRRXSq1reVVVya
+qjdGda0GOOf5wq/KIq2nqmlyidxhuQIDAQABo4ICRzCCAkMwDgYDVR0PAQH/BAQD
+AgWgMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAMBgNVHRMBAf8EAjAA
+MB0GA1UdDgQWBBQlhFuzo8K1BHlZAAdzro1sTbTQIjAfBgNVHSMEGDAWgBTFz0ak
+6vTDwHpslcQtsF6SLybjuTBXBggrBgEFBQcBAQRLMEkwIgYIKwYBBQUHMAGGFmh0
+dHA6Ly9yMTEuby5sZW5jci5vcmcwIwYIKwYBBQUHMAKGF2h0dHA6Ly9yMTEuaS5s
+ZW5jci5vcmcvMB4GA1UdEQQXMBWCE3RsczEuY3J5cHRvaGFjay5vcmcwEwYDVR0g
+BAwwCjAIBgZngQwBAgEwLQYDVR0fBCYwJDAioCCgHoYcaHR0cDovL3IxMS5jLmxl
+bmNyLm9yZy80LmNybDCCAQUGCisGAQQB1nkCBAIEgfYEgfMA8QB3AH1ZHhLheCp7
+HGFnfF79+NCHXBSgTpWeuQMv2Q6MLnm4AAABlgfVtqEAAAQDAEgwRgIhAMt2ii+Q
+8D+UVt40Vy8hn9MW3dwPIh7c4sLh9FjksxGZAiEAmaZKOiMwZyv9M7ys8fewRUl6
+pzmBBPdyfFEkLM0l3hQAdgCvGBoo1oyj4KmKTJxnqwn4u7wiuq68sTijoZ3T+bYD
+DQAAAZYH1baJAAAEAwBHMEUCIGQAIyuvYu5qE40HYgT521jNmiNP2BF+fHbPAndb
+Gnb1AiEAv0/NYAe5opjQJ3+53zoBpK3XJMt5bKceMs7Qr7/S07wwDQYJKoZIhvcN
+AQELBQADggEBACYJxGtjkyQcB+i36OwKbnsFLuseVBPOqow4Jbj2YKJFTBmkgp49
+rLLKy8D5puLVBUBWVnvVQRVFUh73myzNl3bfmdlOSQ4zHK5a61hJraXCKmcgl1ja
+mj4DYu/3kySgivRzkxuVkR0AzG7pQuyIInwIRfYV192W7m8ggDkxXIx4JYN1kdc6
+RdSmWva6QgJZ9ig7ll9flDj2qndzJKQ0Ityb+3Hlv/r0AezIon7lSZ/O2a3iw2Rf
+Mj1zEHyTGccyMCsqiVMpB6ReHuxs4vM62xKHzJxfq5BH1qFvooRUt7dUax1dtcff
+zR6uiccBe37WOkOjZCPDHaPpHhl69lcnsw0=
+-----END CERTIFICATE-----
+subject=CN=tls1.cryptohack.org
+issuer=C=US, O=Let's Encrypt, CN=R11
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: RSA-PSS
+Server Temp Key: X25519, 253 bits
+---
+SSL handshake has read 3292 bytes and written 441 bytes
+Verification: OK
+---
+New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384
+Server public key is 2048 bit
+Secure Renegotiation IS supported
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+SSL-Session:
+    Protocol  : TLSv1.2
+    Cipher    : ECDHE-RSA-AES256-GCM-SHA384
+    Session-ID: C39C1AFFB7B1A5021E266D9307511CD313227A4E8993FF95A2FA37F415132B3D
+    Session-ID-ctx: 
+    Master-Key: 2B638DF1AFB724576E8A9D74097BE2230F2CEDF11AEAE1253977DD60DAC054C17A2496C3EEA33B5C2B56A9E6ACAB6974
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 86400 (seconds)
+    TLS session ticket:
+    0000 - a6 b1 da 3d f8 83 8e 48-f1 5a 33 2f 3d d0 a9 75   ...=...H.Z3/=..u
+    0010 - 8c af b3 ea 0f 9a 28 bd-ea 0c 15 ff 3a 01 52 66   ......(.....:.Rf
+    0020 - de e7 9e 86 19 4a ed 67-c0 47 7a 07 d1 2b c1 bd   .....J.g.Gz..+..
+    0030 - 83 ca e0 bf 6d e2 ed 52-b2 5c c1 8c 7b 0b 16 86   ....m..R.\..{...
+    0040 - ec 9a 24 22 0d 79 c0 60-ec 3f dc d8 dc cb fc 7a   ..$".y.`.?.....z
+    0050 - b2 25 94 f6 06 9c 31 17-ae b9 05 de 55 ff b6 26   .%....1.....U..&
+    0060 - 9c 4c b7 74 7b b6 2e 59-55 5e 42 2f 55 20 32 a8   .L.t{..YU^B/U 2.
+    0070 - 44 37 66 23 c0 7f 1c e2-b6 ac 62 da fb 02 c6 f8   D7f#......b.....
+    0080 - 2a fc 4e 5b b6 a9 03 31-23 db 5e f0 42 d6 3a 8e   *.N[...1#.^.B.:.
+    0090 - 98 c9 49 25 eb 94 8f 57-8d 27 76 51 44 7a ed 37   ..I%...W.'vQDz.7
+    00a0 - d3 9a f1 eb 9a e0 ee 52-0c f6 9b 7d 34 5f e2 f8   .......R...}4_..
+    00b0 - 10 a1 4d b8 c4 68 c5 cc-5e 65 7a 67 c4 6a cf 7d   ..M..h..^ezg.j.}
+    00c0 - 7a cc 7a e0 b1 a2 cd da-4a 56 37 1d cf 28 5f cc   z.z.....JV7..(_.
+
+    Start Time: 1745183538
+    Timeout   : 7200 (sec)
+    Verify return code: 0 (ok)
+    Extended master secret: yes
+---
+closed
